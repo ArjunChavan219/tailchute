@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# uv
+uv.lock
+
+# macOS
+.DS_Store
+
+# Anything dropped locally, in case someone points --dir inside the repo
+drops/
+inbox/
